@@ -178,15 +178,11 @@ h1 span {
 }
 .hero-figure figcaption {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: .3rem .75rem;
+  justify-content: flex-end;
   min-height: 3.2rem;
   padding: .65rem 1.15rem;
   border-top: 1px solid var(--dark-line);
-  color: #d1dbc8;
-  font-size: .8rem;
 }
 .hero-figure figcaption strong {
   color: var(--green);
