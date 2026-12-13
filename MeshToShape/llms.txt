@@ -6,6 +6,8 @@ MeshToShape runs on the user's computer and opens in a browser. Users can inspec
 
 Onshape is optional. A writable Onshape workspace is required for STEP upload, supported native extrusion and revolve features, and Parasolid (.x_t) export through Onshape. Local STEP conversion works without an Onshape account.
 
+MeshToShape targets Windows, macOS, and Linux. The portable x86-64 Linux build requires glibc 2.28 or later and targets Arch Linux, Red Hat Enterprise Linux (RHEL) 8 and later, Fedora, Rocky Linux 8 and later, and CachyOS.
+
 ## Product information
 
 - [MeshToShape product website](https://akitalabsinc.github.io/MeshToShape/): Features, conversion workflow, screenshots, and FAQs.
