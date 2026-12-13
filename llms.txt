@@ -1,15 +1,7 @@
-# SalesDirector
+# Akita Labs Inc.
 
-> SalesDirector is a desktop CRM for Windows, macOS, and Linux with AI email drafting, sales pipeline tracking, and follow-up planning. Try it free for 14 days.
+> Project websites published by Akita Labs Inc.
 
-## Product information
+## Projects
 
-- [CRM and workspace screenshots](https://akitalabsinc.github.io/#workspace)
-- [Desktop downloads and installation](https://akitalabsinc.github.io/#downloads)
-- [License plans and prices](https://akitalabsinc.github.io/#licensing)
-- [Setup, offline use, AI providers, and import FAQ](https://akitalabsinc.github.io/#faq)
-
-## Company
-
-- [Akita Labs Inc.](https://akitalabs.ca)
-- [Contact Akita Labs Inc.](mailto:info@akitalabs.ca)
+- [SalesDirector](https://akitalabsinc.github.io/SalesDirector/llms.txt): Desktop CRM and AI-assisted sales outreach.
