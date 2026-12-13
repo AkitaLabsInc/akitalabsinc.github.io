@@ -86,19 +86,19 @@ img { display: block; width: 100%; height: auto; }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: .68rem;
+  gap: .48rem;
   width: fit-content;
-  color: #f4f9f0;
-  font-size: 1.24rem;
-  font-weight: 760;
-  letter-spacing: .045em;
+  color: #edf2ee;
+  font-size: 1.22rem;
+  font-weight: 740;
+  letter-spacing: .08em;
   line-height: 1;
   text-decoration: none;
   white-space: nowrap;
 }
 
-.brand img { width: 2.3125rem; }
-.brand-secondary { font-weight: 490; color: #b5c9be; font-size: .76rem; letter-spacing: .13em; }
+.brand img { width: 2.5rem; }
+.brand-secondary { font-weight: 560; color: #c3cec8; font-size: .76rem; letter-spacing: .16em; }
 
 .primary-nav {
   display: flex;
