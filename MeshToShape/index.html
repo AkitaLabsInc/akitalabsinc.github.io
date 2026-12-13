@@ -108,7 +108,6 @@
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="kicker"><span class="signal" aria-hidden="true"></span> Local STL to STEP converter</p>
         <h1 id="hero-title">Turn STL meshes into <span>STEP solids.</span></h1>
         <p class="hero-description">Bring mesh files back into your CAD workflow. Inspect an STL, recover compatible surfaces, and export a checked STEP solid on your computer.</p>
         <div class="actions">
@@ -119,10 +118,6 @@
 
       <figure class="hero-figure">
         <div class="hero-plate">
-          <div class="plate-heading" aria-hidden="true">
-            <span><i></i> STL MESH</span>
-            <span>STEP SOLID <i></i></span>
-          </div>
           <img src="assets/mesh-to-solid.webp" width="1536" height="1024" fetchpriority="high" alt="Illustration of a stepped bushing transitioning from a triangular wireframe to a smooth machined solid.">
         </div>
         <figcaption>
@@ -132,34 +127,21 @@
       </figure>
     </section>
 
-    <dl class="specs wrap">
-      <div><dt>Input</dt><dd>ASCII &amp; binary STL</dd></div>
-      <div><dt>Output</dt><dd>Checked STEP solids</dd></div>
-      <div><dt>Processing</dt><dd>On your computer</dd></div>
-      <div><dt>Integration</dt><dd>Optional Onshape export</dd></div>
-    </dl>
-
     <section class="section wrap" id="workflow" aria-labelledby="workflow-title">
       <header class="section-heading">
-        <div>
-          <p class="kicker">Conversion workflow</p>
-          <h2 id="workflow-title">Inspect. Rebuild. Verify.</h2>
-        </div>
+        <h2 id="workflow-title">Inspect. Rebuild. Verify.</h2>
         <p>Use the original shape, repair supported topology problems, or rebuild compatible features as smooth CAD surfaces.</p>
       </header>
       <ol class="workflow-list">
         <li>
-          <span class="step" aria-hidden="true">01</span>
           <h3>Inspect the mesh</h3>
-          <p>Load an STL, set millimetres or inches, and check the dimensions. Use face clusters to see where adjacent triangles form larger surfaces.</p>
+          <p>Load an ASCII or binary STL, set millimetres or inches, and check the dimensions. Use face clusters to see where adjacent triangles form larger surfaces.</p>
         </li>
         <li>
-          <span class="step" aria-hidden="true">02</span>
           <h3>Choose the geometry</h3>
           <p>Preserve the mesh shape, repair supported junctions, or recover smooth holes, bosses, and countersinks on compatible mechanical parts.</p>
         </li>
         <li>
-          <span class="step" aria-hidden="true">03</span>
           <h3>Export a checked STEP</h3>
           <p>MeshToShape reopens the exported STEP, checks the solid, and compares sampled surfaces against your tolerance. Save the measurement report to review the results.</p>
         </li>
@@ -169,10 +151,7 @@
     <section class="section dark" id="workspace" aria-labelledby="workspace-title">
       <div class="wrap">
         <header class="section-heading">
-          <div>
-            <p class="kicker">Product screenshots</p>
-            <h2 id="workspace-title">Inside the workspace.</h2>
-          </div>
+          <h2 id="workspace-title">Inside the workspace.</h2>
           <p>Work through face groups, a rebuilt CAD preview, and checked STEP export in the same workspace. Open a screenshot for a larger view.</p>
         </header>
 
@@ -204,10 +183,7 @@
 
     <section class="section wrap" id="downloads" aria-labelledby="downloads-title">
       <header class="section-heading">
-        <div>
-          <p class="kicker">Sample files</p>
-          <h2 id="downloads-title">Open a converted solid.</h2>
-        </div>
+        <h2 id="downloads-title">Open a converted solid.</h2>
         <p>Compare the original STL cube with its six-face STEP solid. Open the STEP in a CAD tool that supports STEP import.</p>
       </header>
       <div class="download-grid">
@@ -228,7 +204,6 @@
     <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
       <div class="wrap pricing-layout">
         <header>
-          <p class="kicker">Licensing</p>
           <h2 id="pricing-title">Annual seat pricing.</h2>
           <p>One seat covers one named person and includes software updates and email support for the annual term.</p>
           <a class="text-link" href="assets/meshtoshape-price-guide.pdf" download>Download the price guide (PDF) <span aria-hidden="true">↓</span></a>
@@ -249,10 +224,7 @@
     </section>
 
     <section class="section wrap faq" id="questions" aria-labelledby="faq-title">
-      <div>
-        <p class="kicker">FAQ</p>
-        <h2 id="faq-title">Common questions.</h2>
-      </div>
+      <h2 id="faq-title">Common questions.</h2>
       <div class="faq-list">
         <details>
           <summary>What is the difference between STL and STEP?</summary>
@@ -291,13 +263,10 @@
   <footer class="site-footer">
     <div class="wrap">
       <div class="footer-main">
-        <div class="footer-brand">
-          <a class="brand" href="./">
-            <img src="assets/mesh-to-shape-logo.svg" width="38" height="38" alt="">
-            <span>MeshToShape</span>
-          </a>
-          <p>Local STL to STEP conversion for CAD.</p>
-        </div>
+        <a class="brand" href="./">
+          <img src="assets/mesh-to-shape-logo.svg" width="38" height="38" alt="">
+          <span>MeshToShape</span>
+        </a>
         <address>
           <a class="company-link" href="https://akitalabs.ca">Akita Labs Inc. <span aria-hidden="true">↗</span></a>
           <span>4551 Zimmerman Ave</span>
