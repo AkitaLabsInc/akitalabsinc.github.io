@@ -6,3 +6,4 @@
 
 - [SalesDirector](https://akitalabsinc.github.io/SalesDirector/llms.txt): Desktop CRM and AI-assisted sales outreach.
 - [OWL System](https://akitalabsinc.github.io/owl/llms.txt): STM32 flight controller firmware, browser-based ground control, and software-in-the-loop simulation.
+- [GolfTraQ](https://akitalabsinc.github.io/golftraq/llms.txt): Golf course operations software for pace-of-play monitoring, GPS tracking and marshal dispatch.
