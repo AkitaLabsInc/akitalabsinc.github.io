@@ -6,3 +6,4 @@ Sitemap: https://akitalabsinc.github.io/MeshToShape/sitemap.xml
 Sitemap: https://akitalabsinc.github.io/akita-harrier/sitemap.xml
 Sitemap: https://akitalabsinc.github.io/owl/sitemap.xml
 Sitemap: https://akitalabsinc.github.io/altlink-c2/sitemap.xml
+Sitemap: https://akitalabsinc.github.io/pureblackos/sitemap.xml
