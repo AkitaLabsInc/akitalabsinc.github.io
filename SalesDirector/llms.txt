@@ -6,6 +6,7 @@
 
 - [CRM and workspace screenshots](https://akitalabsinc.github.io/SalesDirector/#workspace)
 - [Desktop downloads and installation](https://akitalabsinc.github.io/SalesDirector/#downloads)
+- [Linux installers for Arch Linux, CachyOS, Fedora, Red Hat Enterprise Linux (RHEL), and Rocky Linux](https://akitalabsinc.github.io/SalesDirector/#downloads)
 - [License plans and prices](https://akitalabsinc.github.io/SalesDirector/#licensing)
 - [Setup, offline use, AI providers, and import FAQ](https://akitalabsinc.github.io/SalesDirector/#faq)
 
