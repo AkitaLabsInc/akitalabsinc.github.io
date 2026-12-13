@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OWL System | Open-source flight control, GCS and simulation</title>
+  <meta name="description" content="OWL System combines STM32 flight controller firmware, a browser-based ground control station and software-in-the-loop simulation for VTOL aircraft and rovers.">
+  <meta name="keywords" content="OWL System, open-source flight controller, VTOL flight controller, STM32, ground control station, UAV telemetry, SITL simulator, rover simulation, MAVLink, PX4, ArduPilot">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#10231e">
+  <link rel="canonical" href="https://akitalabsinc.github.io/owl/">
+  <link rel="icon" href="assets/owl-icon.png" type="image/png" sizes="96x96">
+  <link rel="preload" href="assets/adwaita-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:site_name" content="OWL System">
+  <meta property="og:title" content="OWL System | Open-source flight control, GCS and simulation">
+  <meta property="og:description" content="Explore STM32 flight controller firmware, live telemetry in the OWL ground control station and software-in-the-loop simulation.">
+  <meta property="og:url" content="https://akitalabsinc.github.io/owl/">
+  <meta property="og:image" content="https://akitalabsinc.github.io/owl/assets/owl-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OWL System with a screenshot of the OWL Ground Control Station running a five-vehicle simulation.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OWL System | Open-source flight control, GCS and simulation">
+  <meta name="twitter:description" content="A modular stack for VTOL flight control, browser-based ground control and software-in-the-loop simulation.">
+  <meta name="twitter:image" content="https://akitalabsinc.github.io/owl/assets/owl-social.jpg">
+  <meta name="twitter:image:alt" content="OWL System with a screenshot of the OWL Ground Control Station running a five-vehicle simulation.">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://akitalabs.ca/#organization",
+          "name": "Akita Labs Inc.",
+          "url": "https://akitalabs.ca/",
+          "email": "info@akitalabs.ca",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "4551 Zimmerman Ave",
+            "addressLocality": "Niagara Falls",
+            "addressRegion": "ON",
+            "addressCountry": "CA"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://akitalabsinc.github.io/owl/#website",
+          "name": "OWL System",
+          "url": "https://akitalabsinc.github.io/owl/",
+          "inLanguage": "en-CA",
+          "publisher": { "@id": "https://akitalabs.ca/#organization" }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://akitalabsinc.github.io/owl/#webpage",
+          "url": "https://akitalabsinc.github.io/owl/",
+          "name": "OWL System | Open-source flight control, GCS and simulation",
+          "inLanguage": "en-CA",
+          "isPartOf": { "@id": "https://akitalabsinc.github.io/owl/#website" },
+          "mainEntity": { "@id": "https://akitalabsinc.github.io/owl/#software" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://akitalabsinc.github.io/owl/#software",
+          "name": "OWL System",
+          "alternateName": "OWL",
+          "url": "https://akitalabsinc.github.io/owl/",
+          "description": "A development platform combining STM32 flight controller firmware, a browser-based ground control station and software-in-the-loop simulation.",
+          "applicationCategory": "DeveloperApplication",
+          "softwareVersion": "1.2.0-beta.1",
+          "featureList": [
+            "STM32 VTOL flight controller firmware",
+            "Browser-based telemetry, waypoint drafting and flight replay",
+            "Software-in-the-loop scenarios for VTOL aircraft, rovers and boats",
+            "MAVLink integration and PX4 and ArduPilot adapter profiles"
+          ],
+          "screenshot": [
+            "https://akitalabsinc.github.io/owl/assets/owl-gcs-fleet.webp",
+            "https://akitalabsinc.github.io/owl/assets/owl-gcs-telemetry.webp",
+            "https://akitalabsinc.github.io/owl/assets/owl-gcs-waypoints.webp"
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="OWL System home">
+        <img src="assets/owl-icon.png" width="37" height="37" alt="">
+        <span>OWL <span class="brand-secondary">SYSTEM</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#platform">Platform</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#technical">Technical details</a>
+      </nav>
+      <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow release"><span class="release-dot" aria-hidden="true"></span> Development beta <span class="release-version">/ 1.2.0-beta.1</span></p>
+          <h1 id="hero-title">Flight control,<br><em>in focus.</em></h1>
+          <p class="hero-description">OWL System is an open-source development platform for VTOL aircraft and rovers. It brings flight controller firmware, browser-based ground control and software-in-the-loop simulation into one stack.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#screenshots">Explore the dashboard <span aria-hidden="true">↓</span></a>
+            <a class="text-link hero-link" href="#technical">Technical details <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <a class="console-window" href="assets/owl-gcs-fleet.webp" aria-label="View the fleet overview screenshot at full size">
+            <span class="console-bar">
+              <span class="console-title">OWL Ground Control Station</span>
+              <span class="console-expand" aria-hidden="true">↗</span>
+            </span>
+            <img src="assets/owl-gcs-fleet.webp" width="1560" height="920" alt="OWL Ground Control Station with five simulated VTOL vehicles on a local position grid and vehicle health panels on either side." fetchpriority="high">
+          </a>
+          <figcaption class="hero-caption">
+            <span>Fleet overview</span>
+            <span>Software-in-the-loop capture</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section platform-section" id="platform" aria-labelledby="platform-title">
+      <div class="wrap">
+        <header class="section-header">
+          <div>
+            <p class="eyebrow section-label">The platform</p>
+            <h2 id="platform-title">From firmware to<br>ground control.</h2>
+          </div>
+          <p>Develop the controller, exercise it in simulation, and watch what the vehicle reports back. OWL keeps those workflows in the same repository.</p>
+        </header>
+        <div class="platform-grid">
+          <article class="platform-card">
+            <span class="feature-icon chip-icon" aria-hidden="true"></span>
+            <h3>Flight controller firmware</h3>
+            <p>OWL targets STM32 flight controller boards. The repository also contains STM32G4 electronic speed controller firmware and shared libraries for protocols, parameters and flight math.</p>
+          </article>
+          <article class="platform-card">
+            <span class="feature-icon display-icon" aria-hidden="true"></span>
+            <h3>Ground control station</h3>
+            <p>Follow vehicles in the browser, review live attitude, battery and propulsion telemetry, draft waypoints, and replay recorded tracks to investigate a test run.</p>
+          </article>
+          <article class="platform-card">
+            <span class="feature-icon simulation-icon" aria-hidden="true"></span>
+            <h3>Software-in-the-loop</h3>
+            <p>Run named scenarios for VTOL aircraft, rovers and boats. The simulator models vehicle dynamics and sensor inputs, and streams telemetry to the ground control station.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="wrap">
+        <header class="section-header">
+          <div>
+            <p class="eyebrow section-label">Ground control screenshots</p>
+            <h2 id="screenshots-title">Inside the console.</h2>
+          </div>
+          <p>These screenshots show the OWL dashboard during a local, five-vehicle simulation. Open either view for the full-size capture.</p>
+        </header>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <a class="gallery-image" href="assets/owl-gcs-telemetry.webp" aria-label="View the advanced telemetry screenshot at full size">
+              <img src="assets/owl-gcs-telemetry.webp" width="1560" height="920" loading="lazy" decoding="async" alt="Advanced OWL GCS view with the simulated fleet on the grid and the selected aircraft’s flight telemetry in the right panel.">
+              <span class="image-expand" aria-hidden="true">↗</span>
+            </a>
+            <figcaption>
+              <h3>Advanced telemetry</h3>
+              <p>Keep the fleet in view while inspecting the selected vehicle’s flight and sensor data.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a class="gallery-image" href="assets/owl-gcs-waypoints.webp" aria-label="View the waypoint draft screenshot at full size">
+              <img src="assets/owl-gcs-waypoints.webp" width="1560" height="920" loading="lazy" decoding="async" alt="OWL GCS local grid with four numbered draft waypoints and the mission draft panel open beside the route.">
+              <span class="image-expand" aria-hidden="true">↗</span>
+            </a>
+            <figcaption>
+              <h3>Waypoint draft</h3>
+              <p>Review the proposed route and its numbered waypoints alongside the simulation telemetry.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section technical-section" id="technical" aria-labelledby="technical-title">
+      <div class="wrap">
+        <header class="section-header">
+          <div>
+            <p class="eyebrow section-label">Technical details</p>
+            <h2 id="technical-title">What OWL runs on.</h2>
+          </div>
+          <p>OWL System is at version <strong>1.2.0-beta.1</strong>. It is a development and verification baseline. Hardware acceptance and field release remain pending.</p>
+        </header>
+        <div class="technical-grid">
+          <dl class="specs">
+            <div><dt>Flight controller profiles</dt><dd>STM32F405, F722 and F745</dd></div>
+            <div><dt>ESC firmware target</dt><dd>STM32G4</dd></div>
+            <div><dt>Simulated vehicle types</dt><dd>VTOL aircraft, rovers and boats</dd></div>
+            <div><dt>Interoperability</dt><dd>MAVLink, PX4 and ArduPilot adapters</dd></div>
+            <div><dt>Development tools</dt><dd>PlatformIO, Python and a web browser</dd></div>
+          </dl>
+
+          <div class="faq">
+            <h3>Common questions</h3>
+            <details>
+              <summary>Can I run OWL without flight hardware?</summary>
+              <p>Yes. The Python software-in-the-loop simulator can stream vehicle telemetry to the OWL ground control station on the same computer. You can inspect vehicle state and record or replay a simulated flight in the browser.</p>
+            </details>
+            <details>
+              <summary>How does OWL integrate with PX4 or ArduPilot?</summary>
+              <p>OWL has adapter profiles that let PX4 or ArduPilot act as the vehicle-level autopilot behind the OWL companion link. The available functions depend on the profile and the verification completed for that setup.</p>
+            </details>
+            <details>
+              <summary>What does the beta status cover?</summary>
+              <p>The beta supports development, simulator testing and integration work. Each board profile and feature has its own verification scope, and hardware acceptance remains pending.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <h2 id="contact-title">Talk with Akita Labs.</h2>
+          <p>Ask about the OWL platform, simulation or a vehicle integration you’re evaluating.</p>
+        </div>
+        <a class="button contact-button" href="mailto:info@akitalabs.ca?subject=OWL%20System%20inquiry">Email Akita Labs <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="./" aria-label="OWL System home">
+          <img src="assets/owl-icon.png" width="37" height="37" alt="">
+          <span>OWL <span class="brand-secondary">SYSTEM</span></span>
+        </a>
+        <a class="back-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+      <address>
+        <a href="https://akitalabs.ca/">Akita Labs Inc.</a>
+        <span>4551 Zimmerman Ave<br>Niagara Falls, Ontario, Canada</span>
+        <a href="mailto:info@akitalabs.ca">info@akitalabs.ca</a>
+      </address>
+      <nav class="footer-nav" aria-label="Site resources">
+        <a href="sitemap.xml">Sitemap</a>
+        <a href="llms.txt">AI summary</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

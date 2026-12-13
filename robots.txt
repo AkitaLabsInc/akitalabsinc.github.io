@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://akitalabsinc.github.io/sitemap.xml
 Sitemap: https://akitalabsinc.github.io/MeshToShape/sitemap.xml
 Sitemap: https://akitalabsinc.github.io/akita-harrier/sitemap.xml
+Sitemap: https://akitalabsinc.github.io/owl/sitemap.xml

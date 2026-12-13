@@ -5,3 +5,4 @@
 ## Projects
 
 - [SalesDirector](https://akitalabsinc.github.io/SalesDirector/llms.txt): Desktop CRM and AI-assisted sales outreach.
+- [OWL System](https://akitalabsinc.github.io/owl/llms.txt): Open-source flight controller firmware, browser-based ground control, and software-in-the-loop simulation.

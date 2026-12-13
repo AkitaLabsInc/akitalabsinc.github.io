@@ -1,0 +1,19 @@
+# OWL System
+
+> OWL System is an open-source development platform that combines STM32 flight controller firmware, a browser-based ground control station, and software-in-the-loop simulation.
+
+OWL System 1.2.0-beta.1 is a development and verification baseline. Hardware acceptance and field release remain pending. The ground control station supports vehicle telemetry, waypoint drafting, and flight recording and replay. The simulator includes VTOL aircraft, rover, and boat scenarios. MAVLink integration and PX4 and ArduPilot adapter profiles are available within their documented verification scope.
+
+## Product information
+
+- [OWL System](https://akitalabsinc.github.io/owl/) — product overview and development status
+- [Platform](https://akitalabsinc.github.io/owl/#platform) — flight controller firmware, ground control, and simulation
+- [Ground control screenshots](https://akitalabsinc.github.io/owl/#screenshots) — actual OWL dashboard captures from a five-vehicle simulation
+- [Technical details and questions](https://akitalabsinc.github.io/owl/#technical) — board profiles, simulated vehicle types, and autopilot integration
+- [Contact](https://akitalabsinc.github.io/owl/#contact) — Akita Labs Inc., info@akitalabs.ca, 4551 Zimmerman Ave, Niagara Falls, Ontario, Canada
+
+## Screenshots
+
+- [Fleet overview](https://akitalabsinc.github.io/owl/assets/owl-gcs-fleet.webp) — simulated aircraft and health summaries in the local grid view
+- [Advanced telemetry](https://akitalabsinc.github.io/owl/assets/owl-gcs-telemetry.webp) — attitude, position, motors, and ESC data for a simulated aircraft
+- [Waypoint draft](https://akitalabsinc.github.io/owl/assets/owl-gcs-waypoints.webp) — staged route and mission draft panel in the local grid view
