@@ -1,6 +1,6 @@
 # OWL System
 
-> OWL System is an open-source development platform that combines STM32 flight controller firmware, a browser-based ground control station, and software-in-the-loop simulation.
+> OWL System is a development platform that combines STM32 flight controller firmware, a browser-based ground control station, and software-in-the-loop simulation.
 
 OWL System 1.2.0-beta.1 is a development and verification baseline. Hardware acceptance and field release remain pending. The ground control station supports vehicle telemetry, waypoint drafting, and flight recording and replay. The simulator includes VTOL aircraft, rover, and boat scenarios. MAVLink integration and PX4 and ArduPilot adapter profiles are available within their documented verification scope.
 
