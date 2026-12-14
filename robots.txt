@@ -8,3 +8,4 @@ Sitemap: https://akitalabsinc.github.io/owl/sitemap.xml
 Sitemap: https://akitalabsinc.github.io/altlink-c2/sitemap.xml
 Sitemap: https://akitalabsinc.github.io/pureblackos/sitemap.xml
 Sitemap: https://akitalabsinc.github.io/golftraq/sitemap.xml
+Sitemap: https://akitalabsinc.github.io/ESP32-C3-Reticulum-Node/sitemap.xml
